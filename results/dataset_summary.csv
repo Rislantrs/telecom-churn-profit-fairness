@@ -1,0 +1,5 @@
+name,short_name,n_rows,n_features,churn_pct,currency,median_clv,c_contact,primary_sensitive,secondary_sensitive
+Iranian Telecom Churn,Iranian_Churn,3150,13,15.71,Unit,228.48,10.0,AgeTier,TariffPlan
+Iranian Telecom (No Status),Iranian_NoStatus,3150,12,15.71,Unit,228.48,10.0,AgeTier,TariffPlan
+IBM Telco Expanded,IBM_Telco,7043,38,26.54,USD,1131.75,10.0,SeniorCitizen,Gender
+Cell2Cell Telecom,Cell2Cell,51047,58,28.82,USD,581.52,10.0,PrizmCode,CreditTier
