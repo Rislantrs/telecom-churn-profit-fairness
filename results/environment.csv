@@ -1,0 +1,2 @@
+python,os,processor,cpu_count,omp_num_threads,cuda_available,gpu_name,numpy,pandas,scipy,scikit_learn,lightgbm,xgboost,catboost,fairlearn,lime,shap
+3.13.18,Linux-6.6.159+-x86_64-with-glibc2.39,x86_64,12,default,True,NVIDIA L4,2.4.6,2.2.3,1.16.3,1.6.1,4.6.0,3.4.1,1.2.10,0.15.0,installed,0.54.1
