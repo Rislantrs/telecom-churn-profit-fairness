@@ -1,0 +1,14 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw dataset files (download separately via links in README)
+data/*.csv
+data/*.zip
+*.csv
+!results/*.csv
+*.zip
